@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Bio-data</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>My Bio-data</h1></header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="biodata.html">Bio-data</a>
+  </nav>
+  <main class="container">
+    <div class="bio-profile">
+      <div class="profile-photo small">JR</div>
+      <h2>Jayanth R</h2>
+    </div>
+    <h2>Personal Information</h2>
+    <form id="biodataForm">
+      <label for="bioName">Full Name:</label>
+      <input id="bioName" name="bioName" type="text" value="Jayanth R" required>
+
+      <label for="dob">Date of Birth:</label>
+      <input id="dob" name="dob" type="date" required>
+
+      <label for="gender">Gender:</label>
+      <select id="gender" name="gender" required>
+        <option value="">Select Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+        <option>Prefer not to say</option>
+      </select>
+
+      <label for="nationality">Nationality:</label>
+      <input id="nationality" name="nationality" type="text" placeholder="Enter your nationality" required>
+
+      <label for="address">Address:</label>
+      <textarea id="address" name="address" placeholder="Enter your address" required></textarea>
+
+      <label for="languages">Languages Known:</label>
+      <input id="languages" name="languages" type="text" placeholder="Enter languages" required>
+
+      <label for="hobbies">Hobbies:</label>
+      <textarea id="hobbies" name="hobbies" placeholder="Enter your hobbies"></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+    <section id="biodataResult" class="result" aria-live="polite" hidden></section>
+  </main>
+  <footer>Bio-data Page</footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

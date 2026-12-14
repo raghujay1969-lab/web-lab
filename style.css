@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f0ff;
+  color: #333;
+}
+header {
+  background: linear-gradient(to right, #6a11cb, #9b59b6);
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+}
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+header p {
+  margin: 7px 0 0;
+  font-size: 14px;
+}
+nav {
+  background-color: #4b267c;
+  text-align: center;
+  padding: 15px;
+}
+nav a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  margin: 5px 15px;
+  font-weight: bold;
+}
+nav a:hover {
+  color: yellow;
+}
+.container {
+  width: 85%;
+  max-width: 1000px;
+  margin: 30px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+h2, h3 {
+  color: #6a11cb;
+}
+.home-card {
+  max-width: 850px;
+  text-align: center;
+  min-height: 300px;
+}
+.home-card p {
+  line-height: 1.7;
+}
+.profile-photo {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #6a11cb, #b47bd4);
+  border: 3px solid #d9c2f1;
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
+}
+.profile-photo.small {
+  width: 85px;
+  height: 85px;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+.bio-profile {
+  text-align: center;
+  margin-bottom: 25px;
+}
+.bio-profile h2 {
+  margin: 5px 0 15px;
+}
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font: inherit;
+}
+textarea {
+  height: 80px;
+  resize: vertical;
+}
+button {
+  background-color: #6a11cb;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 20px;
+  cursor: pointer;
+  font-size: 15px;
+}
+button:hover {
+  background-color: #4b267c;
+}
+.result {
+  background: #eee8f7;
+  padding: 18px;
+  margin-top: 25px;
+  border-left: 4px solid #6a11cb;
+  border-radius: 5px;
+  overflow-wrap: anywhere;
+}
+.result h2 {
+  margin-top: 0;
+}
+.result p {
+  margin: 8px 0;
+}
+footer {
+  background-color: #4b267c;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+@media (max-width: 600px) {
+  .container {
+    width: 92%;
+    padding: 20px;
+  }
+  nav a {
+    margin: 5px 8px;
+  }
+}

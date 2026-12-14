@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Resume</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>My Resume</h1></header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="biodata.html">Bio-data</a>
+  </nav>
+  <main class="container">
+    <h2>Personal Resume</h2>
+    <form id="resumeForm">
+      <label for="name">Full Name:</label>
+      <input id="name" name="name" type="text" value="Jayanth R" required>
+
+      <label for="email">Email:</label>
+      <input id="email" name="email" type="email" placeholder="Enter your email" required>
+
+      <label for="phone">Phone Number:</label>
+      <input id="phone" name="phone" type="tel" maxlength="10" pattern="[0-9]{10}" placeholder="Enter your phone number" required>
+
+      <label for="objective">Career Objective:</label>
+      <textarea id="objective" name="objective" placeholder="Enter your career objective" required></textarea>
+
+      <label for="education">Education:</label>
+      <textarea id="education" name="education" placeholder="Enter your educational details" required></textarea>
+
+      <label for="skills">Technical Skills:</label>
+      <textarea id="skills" name="skills" placeholder="Enter your technical skills" required></textarea>
+
+      <label for="projects">Projects:</label>
+      <textarea id="projects" name="projects" placeholder="Enter your projects"></textarea>
+
+      <label for="achievements">Achievements:</label>
+      <textarea id="achievements" name="achievements" placeholder="Enter your achievements"></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+    <section id="resumeResult" class="result" aria-live="polite" hidden></section>
+  </main>
+  <footer>Resume Page</footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
